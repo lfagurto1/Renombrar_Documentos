@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+debug_date.py
+debug_dates_order.py
+extraer_texto.py
+extraer_texto_simple.py
+test_pdf_extraction.py
